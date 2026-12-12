@@ -1,0 +1,25 @@
+Hours: [1.  1.5 2.  2.5 3.  3.5 4.  5. ] 
+Marks: [42. 48. 55. 62. 68. 74. 81. 88.]
+Mean: normal=2.812500, outlier=5.312500
+Median: normal=2.750000, outlier=2.750000
+Population variance: normal=1.558594, outlier=56.246094
+Sample variance: normal=1.781250, outlier=64.281250
+Population SD: normal=1.248437, outlier=7.499740
+Sample SD: normal=1.334635, outlier=8.017559
+Dot product: 23
+Population covariance: 18.640625
+Pearson correlation: 0.9949972141058697
+Outlier correlation: 0.6821006560181277
+Constant SD: 0.0 Correlation: None (undefined)
+Rate 0.01: initial loss=18.6666667, final loss=1.77750306, final weight=1.38283429
+Rate 0.05: initial loss=18.6666667, final loss=5.23644134e-06, final weight=1.99894071
+Rate 0.1: initial loss=18.6666667, final loss=1.10225233e-27, final weight=2
+T1 PASS
+T2 PASS
+T3 PASS
+T4 PASS
+T5 PASS
+T6 PASS
+T7-0.01 PASS
+T7-0.05 PASS
+T7-0.1 PASS
